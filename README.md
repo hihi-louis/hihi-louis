@@ -28,9 +28,9 @@
   <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white"/>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hihi-louis&layout=compact&hide_border=true&theme=transparent" />
-</p>
+</p> -->
 
 <p align="center">
   <picture>
